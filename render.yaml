@@ -1,0 +1,7 @@
+services:
+  - type: web
+    runtime: static
+    name: wasteland-road-to-survival
+    rootDir: wasteland
+    buildCommand: ""
+    staticPublishPath: .
